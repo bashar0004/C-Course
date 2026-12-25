@@ -4,7 +4,7 @@ My notes and examples from the course, grouped by topic.
 
 ## 🗺️ Where to revise
 
-### 🟢 1. Basics (`HR/01_Basics`)
+### 🟢 1. Basics (`01_Basics`)
 | Topic | File | Look for |
 |---|---|---|
 | `switch` | Loops_And_Switch.cs | `MoneyChange` |
@@ -14,7 +14,7 @@ My notes and examples from the course, grouped by topic.
 | `short`, `int`, `long`, bits | DataTypes_And_Conversion.cs | `Numbers` |
 | Casting, boxing, `TryParse` | DataTypes_And_Conversion.cs | `TypeConversion` |
 
-### 🟡 2. OOP (`HR/02_OOP`)
+### 🟡 2. OOP (`02_OOP`)
 | Topic | File | Look for |
 |---|---|---|
 | Objects, `this`, `static` | Employee.cs | `Employee`, `TAX` |
@@ -26,7 +26,7 @@ My notes and examples from the course, grouped by topic.
 | Console menu | DolarMenu.cs | `RunMenu` |
 | Indexer, computed property | Ip.cs | `this[int index]`, `Address` |
 
-### 🔴 3. Delegates and Events (`HR/03_Delegates_And_Events`)
+### 🔴 3. Delegates and Events (`03_Delegates_And_Events`)
 | Topic | File | Look for |
 |---|---|---|
 | Multicast delegate | Multicast.cs | `RunMulticastExample` |
@@ -34,10 +34,10 @@ My notes and examples from the course, grouped by topic.
 | Events | Stock.cs | `OnPriceChanged` |
 
 ## ▶️ Run an example
-Call it inside `Main` in `HR/Program.cs`, then:
+Call it inside `Main` in `Program.cs`, then:
 
 ```
-dotnet run --project HR
+dotnet run --project .
 ```
 Examples: `ForEach();`, `RunMenu();`, `Report.RunReport();`
 
