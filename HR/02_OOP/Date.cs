@@ -68,6 +68,8 @@ namespace HR.Classes
         }
 
 
+        // HOW TO USE INSIDE MAIN: new Date().CheckIfWeekEndDay();
+        // The Days enum is in Enums.cs
         public void CheckIfWeekEndDay()
         {
             // 1. Ask the user to enter a day
@@ -85,11 +87,13 @@ namespace HR.Classes
 
 
                //typeof(Days) = which enum to search in; chosenDay = the value to search for.
-                if (Enum.IsDefined(typeof(Days), chosenDay) && chosenDay != Days.NONE)
+                if (Enum.IsDefined(typeof(Days), chosenDay) && chosenDay != Days.NONE && int.PopCount((int)chosenDay) == 1) // exactly 1 bit = a single day
                 {
 
                     // 4. Check if the day is part of WEEKEND using HasFlag
-                    if (chosenDay.HasFlag(Days.WeekEnd))
+                    // Ask "does WeekEnd contain this day?"
+                    // (chosenDay.HasFlag(Days.WeekEnd) would need BOTH Friday and Saturday)
+                    if (Days.WeekEnd.HasFlag(chosenDay))
                     {
                         Console.WriteLine($"{chosenDay} is a WEEKEND day! 🎉");
                     }
@@ -110,73 +114,4 @@ namespace HR.Classes
         }
 
     }
-
-
-    public enum Months
-    {
-        Jan = 1,
-        Feb,//2
-        Mar,//3
-        Apr,//4
-        May,
-        Jun,
-        Jul,
-        Aug,
-        Sep,
-        Oct,
-        Nov,
-        Dec
-
-        //     Console.WriteLine((int)Months.Apr)=4
-        //     Console.WriteLine(Months.Apr)=Apr
-
-
-
-
-
-
-    }
-
-    [Flags]
-    enum Days
-    {
-        NONE = 0b_000_0000,
-        MONDAY = 0b_0000_0001, // 1 (that is the binary representation)
-        TUESDAY = 0b_0000_0010, // 2
-        WEDNESDAY = 0b_0000_0100, // 4
-        THURSDAY = 0b_0000_1000, // 8
-        FRIDAY = 0b_0001_0000, // 16
-        SATURDAY = 0b_0010_0000, // 32
-        SUNDAY = 0b_0100_0000,  // 64
-        WorkDays = SUNDAY | MONDAY | TUESDAY,
-        WeekEnd = FRIDAY | SATURDAY,
-        OverTime = WEDNESDAY | THURSDAY
-
-     /*
-      * WHY?
-  * We want to combine multiple days into ONE variable
-  * without confusing combinations with individual days.
-  *
-  * | (Bitwise OR) combines multiple days:
-  * MONDAY | TUESDAY = 3
-  *
-  * & (Bitwise AND) checks whether a specific day
-  * is included in the combination.
-  *
-  * IMPORTANT:
-  * |  = Combines values (bits).
-  * || = Logical OR (true/false conditions).
-  *
-  * [Flags] tells C# this enum supports combinations
-  * of multiple values.
-  */
-
-     
-
-
-
-    }
-
-   
-
 }

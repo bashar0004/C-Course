@@ -41,6 +41,9 @@ My notes and examples from the course, grouped by topic.
 | Console menu | DolarMenu.cs | `RunMenu` |
 | Indexer, computed property | Ip.cs | `this[int index]`, `Address` |
 | Structs, value types, `const`, returning a new value | DigitalSize.cs | `DigitalSize`, `Add` |
+| `enum`, casting an enum to `int` | Enums.cs | `Months` |
+| `[Flags]`, bitwise OR, `HasFlag` | Enums.cs, Date.cs | `Days`, `CheckIfWeekEndDay` |
+| `Enum.TryParse`, `Enum.IsDefined` | Date.cs | `CheckIfWeekEndDay` |
 
 ---
 
