@@ -116,6 +116,14 @@ namespace HR
             rect += IsBetween30000And59999;
             rect += IsLessThan30000;
 
+            // Note: calling rect(emp) directly runs all 3, but returns only the LAST result.
+            // To get every result, call the methods one by one:
+            Console.WriteLine($"Rule results for {emps[0].fname}:");
+            foreach (IllegibleSales rule in rect.GetInvocationList())
+            {
+                Console.WriteLine($" {rule(emps[0])}");
+            }
+
            
         }
     }

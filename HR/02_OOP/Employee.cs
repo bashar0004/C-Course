@@ -47,14 +47,14 @@ namespace HR.Classes
         //************** METHODS ****************
 
         // Calculate salary = wage * logged hours.
-        // Uses "ref" so the caller must pass an Employee variable by reference.
+        // No parameters needed: it uses the fields of the object that called it (this).
         public double CalculateSalary()
             => this.wage * this.loggedhoures;//(this) is the object that called the function
 
         //************************************************************************************
 
         // Calculate net salary = salary - (salary * TAX).
-        // Uses "ref" for the same reason as above.
+        // Takes the Employee by "ref": the method receives the caller's variable itself, not a copy of it.
         public double CalculateNetSalary(ref Employee emp)
             => emp.salary - (emp.salary * Employee.TAX);
 

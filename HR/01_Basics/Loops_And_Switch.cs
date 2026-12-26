@@ -110,6 +110,7 @@
                 if (i % 2 != 0)
                 {
                     Console.WriteLine($"{counter}- {i}");
+                    counter++;
                 }
                 else
                 {
