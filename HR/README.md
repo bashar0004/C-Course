@@ -15,6 +15,8 @@ My notes and examples from the course, grouped by topic.
 | Casting, boxing, `TryParse` | DataTypes_And_Conversion.cs | `TypeConversion` |
 
 ### 🟡 2. OOP (`02_OOP`)
+> 💡 A class is a user-defined type.
+
 | Topic | File | Look for |
 |---|---|---|
 | Objects, `this`, `static` | Employee.cs | `Employee`, `TAX` |
