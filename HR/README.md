@@ -25,6 +25,7 @@ My notes and examples from the course, grouped by topic.
 | Properties, encapsulation, operator overloading | Dolar.cs | `Amount`, `operator +` |
 | Console menu | DolarMenu.cs | `RunMenu` |
 | Indexer, computed property | Ip.cs | `this[int index]`, `Address` |
+| Structs, value types, `const`, returning a new value | DigitalSize.cs | `DigitalSize`, `Add` |
 
 ### 🔴 3. Delegates and Events (`03_Delegates_And_Events`)
 | Topic | File | Look for |
